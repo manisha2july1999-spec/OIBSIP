@@ -4,7 +4,7 @@
 Train a machine learning model that classifies iris flowers into **setosa**, **versicolor** or **virginica** from 4 measurements: sepal length, sepal width, petal length and petal width (in cm).
 
 ## Demo
-Demo video: <link>
+Demo video: [ManishaSingh_Task1_Demo.mp4](demo/ManishaSingh_Task1_Demo.mp4) (2-3 min walkthrough, 1080p)
 
 ## Dataset
 - **Source:** the [UCI Iris dataset](https://archive.ics.uci.edu/dataset/53/iris), loaded with scikit-learn's built-in [`load_iris()`](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html). No download is needed, so the `data/` folder is empty.

@@ -30,5 +30,3 @@ Thumbs.db
 # NLTK data downloaded locally
 nltk_data/
 
-# Demo videos (too large for GitHub; upload them to LinkedIn/Drive instead)
-*.mp4

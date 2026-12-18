@@ -4,7 +4,7 @@
 Build a machine learning model that reads a message and classifies it as **Spam** (unwanted scams and ads) or **Ham** (a normal, genuine message), using NLP preprocessing and TF-IDF features.
 
 ## Demo
-Demo video: <link>
+Demo video: [ManishaSingh_Task4_Demo.mp4](demo/ManishaSingh_Task4_Demo.mp4) (2-3 min walkthrough, 1080p)
 
 ## Dataset
 - **Source:** [SMS Spam Collection Dataset on Kaggle](https://www.kaggle.com/datasets/uciml/sms-spam-collection-dataset) (originally from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/228/sms+spam+collection)), file `spam.csv`, saved in [`data/`](./data/).

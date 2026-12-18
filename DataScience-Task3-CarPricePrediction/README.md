@@ -4,7 +4,7 @@
 Build a regression model that predicts the **selling price of a used car** from its details: showroom price, age, kilometres driven, fuel type, seller type, transmission, number of previous owners and brand.
 
 ## Demo
-Demo video: <link>
+Demo video: [ManishaSingh_Task3_Demo.mp4](demo/ManishaSingh_Task3_Demo.mp4) (2-3 min walkthrough, 1080p)
 
 ## Dataset
 - **Source:** [Vehicle dataset from CarDekho on Kaggle](https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho), file `car data.csv`, saved in [`data/`](./data/).

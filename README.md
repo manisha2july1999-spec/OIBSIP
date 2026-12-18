@@ -20,16 +20,19 @@ OIBSIP/
 ├── DataScience-Task1-IrisClassification/
 │   ├── ManishaSingh_Task1.ipynb
 │   ├── data/        # empty: Iris is built into scikit-learn
+│   ├── demo/        # ManishaSingh_Task1_Demo.mp4
 │   ├── images/      # saved charts
 │   └── README.md
 ├── DataScience-Task3-CarPricePrediction/
 │   ├── ManishaSingh_Task3.ipynb
 │   ├── data/        # car data.csv
+│   ├── demo/        # ManishaSingh_Task3_Demo.mp4
 │   ├── images/
 │   └── README.md
 └── DataScience-Task4-EmailSpamDetection/
     ├── ManishaSingh_Task4.ipynb
     ├── data/        # spam.csv
+    ├── demo/        # ManishaSingh_Task4_Demo.mp4
     ├── images/
     └── README.md
 ```
